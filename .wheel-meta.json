@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1128,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-104",
+  "project": "electrical-services-morayfield-myths-15182c379ed972d28122c94abd",
+  "parent_t1_ref": "electricianmorayfield-151",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield myths",
+  "intended_url": "http://electrical-services-morayfield-myths-15182c379ed972d28122c94abd.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "e5374fddf35c20c6",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-services-morayfield-planning-guide-44fb5ccbbbb4d779b/",
+      "anchor": "Electrical Services Morayfield Planning Guide: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
